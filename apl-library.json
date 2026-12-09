@@ -1,18 +1,19 @@
 {
-  "name": "ragas",
-  "version": "1.0.0",
-  "title": "مكتبة ragas للغة APL",
-  "description": "تقييم أنظمة RAG. كلمات عربية للغة APL تلف حزمة ragas.",
-  "entry": "ragas_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "ragas"
-  ],
-  "keywords": [
-    "apl",
-    "arabic",
-    "ragas"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-ragas"
+ "name": "ragas",
+ "version": "1.0.0",
+ "title": "مكتبة ragas للغة APL",
+ "description": "تقييم أنظمة RAG. كلمات عربية للغة APL تلف حزمة ragas.",
+ "entry": "ragas_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "ragas"
+ ],
+ "keywords": [
+  "apl",
+  "arabic",
+  "ragas"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-ragas",
+ "package": "ragas"
 }
